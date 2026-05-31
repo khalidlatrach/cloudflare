@@ -4,7 +4,7 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "svelte-cloudflare",
+	"name": "cloudflare",
 	"main": ".svelte-kit/cloudflare/_worker.js",
 	"compatibility_date": "2026-05-30",
 	"compatibility_flags": [
