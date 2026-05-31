@@ -37,7 +37,7 @@
     "database_name": "db",
     "database_id": "32d5a2ec-8bb0-4abd-885b-38a37569346c",
     "migrations_dir":"./src/lib/server/db/migrations",
- }]
+ }],
 
 
 
@@ -47,7 +47,11 @@
 	 * Note: Use secrets to store sensitive data.
 	 * https://developers.cloudflare.com/workers/configuration/secrets/
 	 */
-	// "vars": {  "MY_VARIABLE": "production_value" }
+	"vars": {
+		"ORIGIN": "https://svelte-cloudflare.esokhalid.workers.dev",
+    "BETTER_AUTH_SECRET":"93905fa8-3625-4b97-9ea7-686e8a17bab2"
+
+	},
 	/**
 	 * Service Bindings (communicate between multiple Workers)
 	 * https://developers.cloudflare.com/workers/wrangler/configuration/#service-bindings
